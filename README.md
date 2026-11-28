@@ -513,9 +513,8 @@ submission filename. Generated submissions are ignored by Git.
 ## Team Collaboration
 
 This project was developed collaboratively by a team of two students,
-with both members participating in the implementation of the original
-source code. The team also conducted experiments, evaluated the
-models and prepared the academic report.
+with both members contributing to the implementation, experimentation
+and evaluation of the machine learning and deep learning models.
 
 ## Copyright and Attribution
 
