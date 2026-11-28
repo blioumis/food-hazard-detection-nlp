@@ -1,0 +1,34 @@
+# Competition datasets, submissions and model artifacts
+*.csv
+data/
+submissions/
+models/
+checkpoints/
+*.keras
+*.h5
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.safetensors
+*.bin
+*.model
+*.npy
+*.npz
+
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
