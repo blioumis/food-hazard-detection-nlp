@@ -532,3 +532,12 @@ This repository is prepared for educational and portfolio purposes.
 The datasets, trained models and hidden-test predictions are not
 included. Public distribution of the competition code remains subject
 to the applicable competition rules, permissions and licensing terms.
+
+All rights reserved for the original student-developed source code and
+documentation. No open-source license is granted for those contributions.
+
+The student-developed material may not be presented as another person's
+own work or falsely attributed to someone other than its contributors.
+Reuse or redistribution requires the permission of the relevant rights
+holders, except as otherwise permitted by applicable law or the GitHub
+platform terms.
